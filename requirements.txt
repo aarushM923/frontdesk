@@ -1,0 +1,19 @@
+# Runtime dependencies (pinned so every machine gets the same versions)
+fastapi==0.162.0
+uvicorn[standard]==0.54.0
+pydantic-settings==2.16.2
+python-dotenv==1.2.4
+python-multipart==0.0.33
+jinja2==3.1.6
+pyyaml==6.0.3
+twilio==9.12.0
+openai==3.44.0
+websockets==17.4
+httpx==0.28.1
+SQLAlchemy[asyncio]==2.1.7
+aiosqlite==0.22.1
+asyncpg==0.32.0
+redis==8.1.0
+fakeredis==2.40.0
+numpy==2.4.6
+onnxruntime==1.31.1

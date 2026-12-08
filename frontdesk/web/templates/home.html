@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FrontDesk</title>
+<meta name="description" content="An AI receptionist that answers a small business's phone: books appointments, answers questions, takes messages.">
+<style>
+  :root {
+    color-scheme: light;
+    --page: #f6f4ef;
+    --surface: #fffdf9;
+    --ink: #1c1b18;
+    --ink-2: #55524a;
+    --ink-3: #8a8679;
+    --line: rgba(28, 27, 24, 0.12);
+    --accent: #1f5f4a;
+    --accent-ink: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --page: #141311; --surface: #1d1c19; --ink: #f1eee6; --ink-2: #c2bdb0; --ink-3: #87836f;
+      --line: rgba(241, 238, 230, 0.12); --accent: #5fb597; --accent-ink: #0f1a16;
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --page: #141311; --surface: #1d1c19; --ink: #f1eee6; --ink-2: #c2bdb0; --ink-3: #87836f;
+    --line: rgba(241, 238, 230, 0.12); --accent: #5fb597; --accent-ink: #0f1a16;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--ink); font: 17px/1.5 Georgia, "Iowan Old Style", "Palatino Linotype", serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 56px 16px 64px; }
+  h1 { font-size: 40px; line-height: 1.1; margin: 0 0 16px; font-weight: 600; letter-spacing: -0.01em; }
+  h2 { font-size: 22px; margin: 40px 0 12px; font-weight: 600; }
+  p { margin: 0 0 14px; color: var(--ink-2); }
+  .lead { font-size: 20px; color: var(--ink); }
+  .call { display: inline-block; margin: 12px 0 4px; padding: 14px 22px; border-radius: 12px; background: var(--accent); color: var(--accent-ink);
+          text-decoration: none; font: 600 22px/1 system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: 0.01em; }
+  .call small { display: block; font-size: 13px; font-weight: 400; margin-top: 6px; opacity: .85; }
+  .try { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; margin: 24px 0; }
+  .try p { margin: 0 0 8px; }
+  .try ul { margin: 8px 0 0; padding-left: 20px; color: var(--ink-2); }
+  .try li { margin: 4px 0; }
+  .steps { padding-left: 0; list-style: none; counter-reset: step; }
+  .steps li { counter-increment: step; display: grid; grid-template-columns: 32px 1fr; gap: 12px; margin: 10px 0; color: var(--ink-2); }
+  .steps li::before { content: counter(step); font: 600 14px/28px system-ui, sans-serif; width: 28px; height: 28px; text-align: center; border-radius: 50%; border: 1px solid var(--line); color: var(--ink); }
+  .fine { font-size: 14px; color: var(--ink-3); border-top: 1px solid var(--line); padding-top: 16px; margin-top: 40px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>A receptionist that never puts anyone on hold.</h1>
+  <p class="lead">FrontDesk answers a small business's phone. It books and moves appointments on the real calendar, answers the questions people actually ask, and takes a message when it should.</p>
+
+  <div class="try">
+    <p><strong>Try it.</strong> The line below is answering for {{ demo.name }}, a made-up practice with a real calendar.</p>
+    <a class="call" href="tel:{{ number }}">{{ pretty }}<small>call now, any hour</small></a>
+    <ul>
+      <li>Ask for a cleaning next week and pick a time it offers.</li>
+      <li>Interrupt it mid-sentence. It stops and listens.</li>
+      <li>Call back from the same phone: it will know you and your appointment.</li>
+      <li>Ask something it can't know. It takes a message instead of guessing.</li>
+    </ul>
+  </div>
+
+  <h2>How a business gets one</h2>
+  <ol class="steps">
+    <li>You send over your hours, services, prices and the questions you get asked most. One page is plenty.</li>
+    <li>You get a number to call and test for a few days. Change anything you like.</li>
+    <li>Forward your business line to it, all day or only after hours. Done.</li>
+  </ol>
+
+  <h2>What it won't do</h2>
+  <p>It never invents a price, an opening or a policy. If something isn't in your notes, it says so and offers to have you call back. Every call is transcribed and every booking lands on a dashboard you can check from your phone.</p>
+
+  <p class="fine">Every call starts with a recording notice. Recordings are deleted after 30 days.</p>
+</div>
+</body>
+</html>

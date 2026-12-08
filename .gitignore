@@ -1,0 +1,17 @@
+# Python virtual environment (recreate with: python3.11 -m venv .venv)
+.venv/
+
+# Secrets: never commit these
+.env
+
+# Python and test caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local data: SQLite databases and call recordings
+*.db
+recordings/
+
+# macOS
+.DS_Store

@@ -1,0 +1,76 @@
+# Demo business. Northstar Family Dental is made up; the calendar is real.
+# Copy this file to add a client: see businesses/README.md.
+id: northstar-dental
+name: Northstar Family Dental
+phone_numbers:
+  - "+18554634568"
+timezone: America/New_York
+address: "48 Main Street, Edison, New Jersey"
+description: >
+  A family dental practice in Edison. Dr. Priya Raman and Dr. Daniel Okafor see adults and children.
+  New patients are welcome.
+
+greeting: "Thanks for calling Northstar Family Dental. This is the virtual front desk. Are you calling to book a visit, or can I help with something else?"
+greeting_es: "Gracias por llamar a Northstar Family Dental. ¿Llama para hacer una cita, o le puedo ayudar con otra cosa?"
+languages: [en, es]
+
+hours:
+  mon: {open: "08:00", close: "17:00"}
+  tue: {open: "08:00", close: "17:00"}
+  wed: {open: "08:00", close: "19:00"}
+  thu: {open: "08:00", close: "17:00"}
+  fri: {open: "08:00", close: "14:00"}
+  sat: {open: "09:00", close: "13:00"}
+  sun: closed
+
+services:
+  - name: Cleaning and checkup
+    minutes: 45
+    price: "$120, usually covered in full by insurance"
+    description: "Exam, cleaning and X-rays if due. For new and existing patients."
+  - name: Toothache or emergency visit
+    minutes: 30
+    price: "$95 exam fee, treatment quoted on the day"
+    description: "Same-day where possible for pain, swelling or a broken tooth."
+  - name: Teeth whitening
+    minutes: 60
+    price: "$350"
+  - name: Filling
+    minutes: 45
+    price: "from $180 depending on size"
+  - name: Consultation for braces or Invisalign
+    minutes: 30
+    price: "free"
+
+booking:
+  slot_minutes: 15
+  buffer_minutes: 0
+  min_notice_minutes: 90
+  max_days_ahead: 60
+  capacity: 2   # two hygienist chairs run at the same time
+
+faq:
+  - q: Do you take insurance?
+    a: "Yes. We're in network with Delta Dental, Cigna, Aetna, MetLife and Guardian. For other plans we give you an itemized receipt to submit yourself."
+  - q: Do you see children?
+    a: "Yes, from age three."
+  - q: Where do I park?
+    a: "There's a free lot behind the building, entrance on Oak Lane."
+  - q: Are you taking new patients?
+    a: "Yes. New patients book a cleaning and checkup as their first visit."
+  - q: What should I bring to a first visit?
+    a: "Your insurance card, a photo ID, and a list of any medications. Please arrive ten minutes early for paperwork."
+  - q: Do you offer payment plans?
+    a: "Yes, through CareCredit for treatments over $300."
+  - q: What if I need to cancel?
+    a: "Please give us 24 hours notice. Cancelling on the day may carry a $50 fee."
+
+# Empty: nobody is standing by for transfers at the demo, so the agent takes a message instead.
+transfer_number: ""
+sms_confirmations: true
+voice: aura-2-thalia-en
+
+extra_instructions: >
+  If someone describes severe pain, bleeding that won't stop, or facial swelling, treat it as urgent:
+  offer the earliest "Toothache or emergency visit" slot today, and if there is none, tell them to go to
+  urgent care or the emergency room and take a message so the office calls them first thing.

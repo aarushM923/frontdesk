@@ -15,3 +15,6 @@ recordings/
 
 # macOS
 .DS_Store
+
+# Upwork drafts and personal notes: never published
+upwork/

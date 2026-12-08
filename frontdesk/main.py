@@ -25,6 +25,9 @@ from frontdesk.telephony import twilio_stream as ts
 from frontdesk.web.routes import build_public_router
 
 log = logging.getLogger("frontdesk")
+# uvicorn only configures its own loggers, so without this the app's INFO lines (which business
+# answered, call started, per-turn latency) never reach the server logs.
+logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
 
 EMPTY_TWIML = '<?xml version="1.0" encoding="UTF-8"?><Response/>'
 
